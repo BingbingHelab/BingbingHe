@@ -1,0 +1,11 @@
+papers 1: Mitigating xenogeneic barriers to chimerism through Cas13-induced host attenuation
+
+papers 2: Generation of rat forebrain tissues in mice. Cell.
+papers 3:  RNA innate immunity constitutes a barrier for interspecies chimerism. Cell.
+papers 4: Modulation of metabolic functions through Cas13d-mediated gene knockdown in liver. Protein & Cell.
+papers 5: High-fidelity Cas13 variants for targeted RNA degradation with minimal collateral effects. Nature Biotechnology.
+papers 6: Recent advances in interspecies chimeras and organogenesis
+papers 7: 
+papers 8: 
+papers 9: 
+paper 10: 
