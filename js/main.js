@@ -65,6 +65,18 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // ---- Hero button clicks (Explore Our Research) ----
+  document.querySelectorAll('.hero a[href^="#"]').forEach(link => {
+    link.addEventListener('click', (e) => {
+      const href = link.getAttribute('href');
+      if (href && href.startsWith('#')) {
+        e.preventDefault();
+        const targetId = href.substring(1);
+        showSection(targetId);
+      }
+    });
+  });
+
   // ---- Back to top ----
   backToTop.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
